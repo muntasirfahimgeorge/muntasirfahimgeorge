@@ -34,7 +34,7 @@ A modern workout library and planning application built with Next.js.
 
 🔗 [Live Project](https://assigenment-6-q8w5.vercel.app/)
 🔗 [GitHub Repository](https://github.com/muntasirfahimgeorge/Assigenment-6)
-
+🔗 https://muntasir-portfolio-lac.vercel.app/
 ---
 
 ## 📊 GitHub Stats
